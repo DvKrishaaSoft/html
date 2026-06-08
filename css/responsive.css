@@ -1,0 +1,236 @@
+@media(min-width:1680px){
+  
+}
+@media(min-width:1440px) and (max-width:1679px){
+	
+}
+@media (max-width: 1440px){
+   
+}
+@media (min-width:1024px) and (max-width: 1440px){
+
+}
+@media (min-width:1281px){
+
+}
+@media (min-width:1280px) and (max-width: 1300px){
+    
+}
+@media (min-width:1200px) and (max-width: 1400px){
+	
+}
+@media (min-width:1200px) and (max-width: 1280px){
+	.home-banner-content{	
+		padding:0 80px;
+	}	
+}
+@media (max-width: 1199px){
+
+}
+@media (min-width:992px) and (max-width: 1199px){
+	.home-banner-content{
+		width:960px;
+		padding:0 80px;
+	}
+	.category-half{
+		width:47%;
+	}
+	.home-events-container{
+		background-image:none;
+	}
+	.events-intro{
+		padding:40px;
+		background-image: url(../images/events-intro-bg.jpg);
+		background-repeat: no-repeat;
+		background-size:cover;
+	}
+	.events-images{
+		width:550px;
+	}
+	
+}
+@media (max-width: 991px){		
+	.navbar-nav{
+		margin:75px -10px 10px -10px
+	}
+	.nav>li>a{
+		padding: 10px 30px;
+	}
+	.navbar-toggler { 		
+		padding: 0px;
+		margin:15px 15px 0 0;
+		width: 30px;
+		height: 30px;
+		border: 0px none;
+		border-radius: 0px;
+		background-image: url(../images/open-menu-mobile.png);
+		background-repeat: no-repeat;
+		background-position: center;			
+	}
+	.navbar-toggler:focus{
+		outline:none;
+	}
+	.navbar-toggler.open {
+		width: 30px;
+		height: 30px;
+		padding: 0px;
+		border-radius: 0px;
+		background-image: url(../images/close-menu-mobile.png);
+		background-repeat: no-repeat;
+		background-position: center;			
+	}
+}
+@media (min-width:768px) and (max-width:991px){		    
+	.home-banner-content{
+		width:740px;
+		padding:0 80px;
+	}
+	.pattern-selector-single{
+		padding:5px;
+	}
+	.pattern-selector-single img{
+		width:65px;
+	}
+	.sec-home-creative .creative,.sec-home-creative .knowhow,.sec-home-creative .devoted{
+		min-height:400px
+	}
+	.category-half{
+		width:47%;
+	}
+	.overlay-text p{
+		display:none;
+	}
+	.home-events-container{
+		background-image:none;
+	}
+	.events-intro{
+		padding:40px;
+		background-image: url(../images/events-intro-bg.jpg);
+		background-repeat: no-repeat;
+		background-size:cover;
+	}
+	.events-images{
+		width:380px;
+	}
+	.footer-links ul li a{
+		padding:0 5px;
+	}
+	.related-products-wrapper{
+		background-size:27%;
+	}
+}
+@media (max-width: 767px){ 	
+	.home-banner-single img{
+		height:350px;
+	}
+	.home-banner-content{
+		width:100%;
+		top:25%;
+		padding: 0 75px;
+	}
+	.home-banner-single h3{
+		font-size:32px;
+		line-height:35px;
+	}
+	.home-pattern-content{
+		padding:0;
+	}
+	.home-pattern-content h1{
+		font-size: 35px;
+		line-height: 42px;
+	}
+	.pattern-selector-single img{
+		width:45px;
+	}
+	.pattern-selector-single p{
+		margin:10px 0;
+		line-height:20px;
+	}
+	.category-half{
+		width:46%;
+	}
+	.category-full img,.category-half img,.category-ful.category-bottom img{
+		width:100%;
+		height:100%;
+	}
+	.overlay-text p{
+		display:none;
+	}
+	.home-campaign .container{
+		display:block;		
+	}
+	.home-events .col-sm-12{
+		padding:0;
+	}
+	.home-events-container{
+		flex-wrap:wrap;
+		flex-direction:column-reverse;
+		background-size:cover;
+	}
+	.events-intro{
+		width:100%;
+		min-height:auto;
+		flex-basis: 100%; 
+		padding:30px;		
+	}
+	.events-images{
+		width:100%;		
+		flex-basis: 100%;		
+	}
+	.events-images h2{
+		padding-right:15px;
+		color:#fffbd3		
+	}
+	.sec-home-testimonials h2,.newsletter-container h2{
+		font-size:40px;
+	}
+	.footer-container div{
+		margin:15px auto;
+		text-align:center;
+	}
+	.footer-links ul li{
+		margin:10px 0;
+	}
+	.product-detail-single .detail-info{
+		width:100%;		
+	}
+	.product-gallery-thumbnails a{
+		width:90px;
+		height:90px;
+	}
+	.product-gallery-thumbnails.owl-carousel .owl-stage{
+		margin:0 auto;
+		text-align:center;
+	}
+	.product-detail-content h1{
+		margin:10px 0;
+	}
+	.sec-container.related-products{
+		padding:0 0 40px 0;
+	}
+	.related-products-wrapper{
+		padding-bottom:30px;
+		background-size:cover
+	}
+	.related-products h2{
+		margin:0;
+		padding:20px 0;
+		font-size:42px;
+		color:#fffad2;
+	}
+	.related-products-carousel{
+		padding-left:0;
+	}
+}
+@media (max-width: 600px){
+
+}
+@media (min-width: 320px) and (max-width:480px){
+	.newsletter-container h2{
+		font-size:32px;
+		line-height:30px;
+	}
+	.newsletter_form input[type="email"]{
+		width:62%;
+	}
+}
